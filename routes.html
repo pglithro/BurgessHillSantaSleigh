@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Burgess Hill Santa Sleigh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style/main.css" />
+    <script>
+      function searchTable() {
+        // Declare variables
+        var input, filter, table, tr, td, i, txtValue;
+        input = document.getElementById("searchInput");
+        filter = input.value.toUpperCase();
+        table = document.getElementById("routesTable");
+        tr = table.getElementsByTagName("tr");
+
+        // Loop through all table rows, and hide those who don't match the search query
+        for (i = 0; i < tr.length; i++) {
+          tdRoad = tr[i].getElementsByTagName("td")[0];
+          tdDate = tr[i].getElementsByTagName("td")[1];
+          if (tdRoad||tdDate) {
+            txtValueRoad = tdRoad.textContent || tdRoad.innerText;
+            txtValueDate = tdDate.textContent || tdDate.innerText;
+            if (txtValueRoad.toUpperCase().indexOf(filter) > -1 || txtValueDate.toUpperCase().indexOf(filter) > -1) {
+              tr[i].style.display = "";
+            } else {
+              tr[i].style.display = "none";
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="centre">
+      <img
+        src="https://res.cloudinary.com/pglithro/image/upload/f_auto/q_auto/w_800/RT/AdobeStock_184797972_rw40zu_y1wuoh.png"
+        width="800"
+        height="269"
+        alt="baubles"
+      />
+      <h1>Planned Routes</h1>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+      </ul>
+
+      <!-- 
+<p class="newRoutes"><b>IMPORTANT - NEW Routes for 2024</b><br/>
+Santa has streamlined some of his weekend routes, please consult the map to check if you need to travel to the end of your road (even if it is listed below).</p>
+ -->
+
+      <input
+        type="text"
+        id="searchInput"
+        onkeyup="searchTable()"
+        placeholder="Search for roads or dates..."
+      />
+      <table id="routesHeader">
+        <tr class="header">
+          <th style="width:400px;">Road</th>
+          <th style="width:220px;">Date</th>
+        </tr>
+      </table>
+      <div id="routes">
+        <table id="routesTable">
+          <tr class="header">
+            <th style="width:400px;height:1px;"></th>
+            <th style="width:220px;height:1px;"></th>
+          </tr>
+        </table>
+
+        <script>
+          var dates = [      {
+                      "date": "27th Nov",          "link": "https://res.cloudinary.com/pglithro/image/upload/q_auto/Burgess_Hill_Santa_Poster_2025_u2bipe.pdf",          "roads": ["Oakhall Park", "Hazel Grove", "Pinehurst", "Franklands Way", "Greenlands Close", "Greenlands Drive", "Willowhurst"]
+                  },
+          {
+            "date": "29th Nov","link": "https://res.cloudinary.com/pglithro/image/upload/f_auto/q_auto/01_Royal_George_shctko.png","roads": [  "Royal George Road",  "Denham Road",  "West Park Crescent",  "Royal George Road/St Edwards Church",  "Weald Road",  "Southway",  "South Drive",  "Victoria Avenue",  "Royal George Road",  "Condor Way",  "Orchard Road",  "Cherry Close",  "Orchard Road",  "Orchard Way",  "Royal George",  "Livingstone Road",  "Western Road",  "Fairfield Road",  "Gloucester Road",  "Slimbridge Road",  "Newport Road",  "London Road",  "Cromwell Road",  "Fairfield Road",  "St Marys Road",  "Dunstall Farm Road",  "Dunstall Avenue",  "Jupps",  "West Street",  "The Cricketers"
+            ]
+          },      {
+                  	"date": "30th Nov",
+                  	"link": "https://res.cloudinary.com/pglithro/image/upload/f_auto/q_auto/02_triangle_phfcqb.png",
+            "roads": [  "The Triangle",  "The Acorns",  "The Oaks",  "Bluebell Way",  "Foxglove Close",  "Bramble Gardens",  "Baylis Crescent",  "Saxby Road",  "Mocatta Way",  "Wheatsheaf Close",  "Sussex Way",  "Howard Avenue",  "Valentine Drive",  "Dyall Close",  "Withy Bush",  "The Brooks",  "Bretton",  "Sussex Way",  "Wisden Avenue",  "Riddiford Drive",  "Fairbridge Way",  "Platinum Way",  "Commonwealth Avenue"
+            ]
+                  },      {
+                  	"date": "1st Dec",
+                  	"link": "https://res.cloudinary.com/pglithro/image/upload/q_auto/Burgess_Hill_Santa_Poster_2025_u2bipe.pdf",
+                  	"roads": ["Crescent Road", "Firtoft", "Midfields Drive", "Midfield Close", "Miller Way", "St Wifrids Road", "Backhouse Lane", "Noel Rise", "Noel Green"]
+                  },      {
+                  	"date": "3rd Dec",
+                  	"link": "https://res.cloudinary.com/pglithro/image/upload/q_auto/Burgess_Hill_Santa_Poster_2025_u2bipe.pdf",
+                  	"roads": ["Welbeck Drive", "Farnlea", "Barkdale", "Huntington", "Romaine Close", "Manor Road", "Larkspur Drive", "Amaryllis Road", "The Vineries"]
+                  },      {
+                  	"date": "4th Dec",
+                  	"link": "https://res.cloudinary.com/pglithro/image/upload/q_auto/Burgess_Hill_Santa_Poster_2025_u2bipe.pdf",
+                  	"roads": ["Golden Hill", "Swann Close", "Johnson Drive", "Kings Way", "Copestake Drive", "Quarry Close", "Rolfe Drive", "Mansion Close"]
+                  },      {
+                  	"date": "6th Dec",
+                  	"link": "https://res.cloudinary.com/pglithro/image/upload/f_auto/q_auto/03_Kingsway_o8jao2.png",
+                  	"roads": ["The Warren","Singleton Way","Kirdford Close","Drovers Way","The Ridings","The Holt","Burdocks Drive","Kings Ride","ColdWaltham Lane","Wheelwright Lane","Barnside Avenue","Winkhurst Way","Farm Way","Kings Way"]
+                  },      {
+                  	"date": "7th Dec",
+                  	"link": "https://res.cloudinary.com/pglithro/image/upload/f_auto/q_auto/04_Chanctonbury_xl3bfw.png",
+                  	"roads": ["Hammonds Ridge","Daynes Way","Edwin Street","Pepper Drive","Mayhouse Road","Beale Street","Henry Burt Way","Rastrick Close","Pangdene Close","Capers","Oakmead Road","Meadow Lane","Potters Lane","Nightingale Lane","Priory Road","Holmesdale Road","Chanctonbury Road"]
+
+                  },      {
+                  	"date": "8th Dec",
+                  	"link": "https://res.cloudinary.com/pglithro/image/upload/q_auto/Burgess_Hill_Santa_Poster_2025_u2bipe.pdf",
+                  	"roads": ["Kings Weald Estate", "Wyvern Way", "Curf Way", "Batt Street", "Tindal Crescent", "Tinchurch Drive", "Fish Tail Road", "Bonnet Lane", "Terracotta Lane", "Kilnwood Avenue", "Craftsmans Crescent", "Arrow Gardens", "Claystock Rise", "Heritage Lane", "Benjamin Way"]
+                  },      {
+                  	"date": "10th Dec",
+                  	"link": "https://res.cloudinary.com/pglithro/image/upload/q_auto/Burgess_Hill_Santa_Poster_2025_u2bipe.pdf",
+                  	"roads": ["Robin Road", "Skylark Way", "Linnet Lane", "Brambling Way", "Woodpecker Drive", "Blackbird Close", "Woodpecker Cres", "Sparrow Way", "Wren Close", "Coulstock Road", "Stealing Close", "Swallow Rest", "Copper Close", "Barley Drive", "The Maltings"]
+                  },      {
+                  	"date": "11th Dec",
+                  	"link": "https://res.cloudinary.com/pglithro/image/upload/q_auto/Burgess_Hill_Santa_Poster_2025_u2bipe.pdf",
+                  	"roads": ["Glendale Road", "Alexandra Road", "Marlborough Drive", "Ravenswood Road", "Inholmes Park Road", "Avonhurst", "Inholmes Close", "Broad Green Avenue", "Wykeham Way"]
+                  },      {
+                  	"date": "13th Dec",
+                  	"link": "https://res.cloudinary.com/pglithro/image/upload/f_auto/q_auto/05_valebridge_ehugcp.png",
+                  	"roads": ["Mill Rose Way","Valebridge Road","Medway Gardens","Valebridge Drive","Charlwood Road","Chichester Way","Downscroft","Orchard Close","Charlwood Gardens","Watermill pub","Gladstone Road","Gordon Road","Junction Road","Stirling Court Road","Cants Lane","Woodland Avenue","Northway","Eastdale Road","St Andrews Road","The Nursery","St Andrews Church"]
+
+                  },      {
+                  	"date": "14th Dec",
+                  	"link": "https://res.cloudinary.com/pglithro/image/upload/f_auto/q_auto/06_Maple_Drive_we4btc.png",
+                  	"roads": ["Lidl superstore","Leylands Road","Leylands Park","Bedelands Close","Maple Drive","Chestnut Close","The Blackthorns","The Willows","Coopers Close","Burgess Hill Town FC","Eastbridge Avenue","Buckthorn Place","The Hawthorns","Dumbrills Close","Berry Close","Faulkners Way","Blackstone Way","Oakenfield","Stonefield Way","Packham Way","Bridge Close","Forge Way","Bramber Way","Marle Avenue","Leylands Road","Petworth Drive","Sheddingdean School"]
+                  },      {
+                  	"date": "15th Dec",
+                  	"link": "https://res.cloudinary.com/pglithro/image/upload/q_auto/Burgess_Hill_Santa_Poster_2025_u2bipe.pdf",
+                  	"roads": ["Unicorn Way", "Icarus Avenue", "Pegasus Place", "Phoenix Rise", "Rhea Close", "Aphrodite Way", "Atlas Crescent", "Hestia Place"]
+                  },      {
+                  	"date": "17th Dec",
+                  	"link": "https://res.cloudinary.com/pglithro/image/upload/q_auto/Burgess_Hill_Santa_Poster_2025_u2bipe.pdf",
+                  	"roads": ["St Peters Road", "Windmill Drive", "Highlands Drive", "Wyberlye", "St Johns Avenue", "Park Close"]
+                  },      {
+                  	"date": "18th Dec",
+                  	"link": "https://res.cloudinary.com/pglithro/image/upload/q_auto/Burgess_Hill_Santa_Poster_2025_u2bipe.pdf",
+                  	"roads": ["Shearings Drive", "Sycamore Drive", "Folders Grove", "Folders Gardens", "Winton Close", "Folders Grange", "Thornhurst Oak Grange", "Folders Close"]
+                  }];
+
+          for (var i = 0; i < dates.length; i++){
+          for (var j = 0; j < dates[i].roads.length; j++){
+
+          	// Find a <table> element with id="routesTable":
+          var table = document.getElementById("routesTable");
+
+          // Create an empty <tr> element and add it to the 1st position of the table:
+          var row = table.insertRow(-1);
+          row.setAttribute("onclick","window.open('"+dates[i].link+"', '_blank').focus();");
+
+          // Insert new cells (<td> elements) at the 1st and 2nd position of the "new" <tr> element:
+          var cell1 = row.insertCell(0);
+          var cell2 = row.insertCell(1);
+
+          // Add some text to the new cells:
+          cell1.innerHTML = dates[i].roads[j];
+          cell2.innerHTML = dates[i].date;
+
+          }
+          }
+        </script>
+      </div>
+
+      <div id="logos">
+        <a target="_blank" href="https://www.facebook.com/RoundTable95/"
+          ><img
+            class="rt-space-left"
+            src="https://res.cloudinary.com/pglithro/image/upload/f_auto/q_auto/w_150/RT/Round_Table_Great_Britain_Ireland_2024_Logo_White_Yellow-02_gtuq8b"
+            alt="Round Table Logo"
+            width="150"
+            height="145" /></a
+        ><a
+          target="_blank"
+          href="https://www.rotary-ribi.org/clubs/page.php?PgID=689135&ClubID=1441"
+          ><img
+            src="https://res.cloudinary.com/pglithro/image/upload/f_auto/q_auto/RT/Rotary_International_Logo_dshmke_cpl40j.png"
+            width="144"
+            height="144"
+            alt="Rotary Club"
+        /></a>
+      </div>
+
+      <img
+        src="https://res.cloudinary.com/pglithro/image/upload/f_auto/q_auto/w_800/RT/AdobeStock_184797972_rw40zu_rueidt.png"
+        width="800"
+        height="356"
+        alt="Santa's Sleigh"
+      />
+    </div>
+  </body>
+</html>
